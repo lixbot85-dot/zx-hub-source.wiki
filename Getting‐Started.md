@@ -72,4 +72,4 @@ Depois de carregar, explore as abas:
 - Não execute códigos que afirma que é o dono do ZXhub
 - Nao use em contas principais (risco de ban)
 
-[Voltar para Home](../../wiki/Home)
+[Home](home)
