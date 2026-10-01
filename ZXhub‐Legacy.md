@@ -1,6 +1,6 @@
 # ZXhub Legacy — 1.0.9 (Build 444)
 
-> Versao final estavel do ZX Hub. Nao recebera mais features novas, apenas correcoes de bugs.
+> Versao final estavel do ZX Hub. Nao recebera mais features novas e nem correcoes de bugs.
 
 ![Status](https://img.shields.io/badge/Status-Legacy%20%2F%20Final-orange.svg)
 ![Build](https://img.shields.io/badge/build-444-yellow)
