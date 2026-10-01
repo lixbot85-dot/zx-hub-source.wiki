@@ -257,10 +257,11 @@ O script possui uma blacklist interna. Se detectado, ele para imediatamente ou e
 ## Problemas conhecidos
 
 - Ultra Instinct — deprecated, nao funciona
-- FLY — nao testado em todos os jogos
-- Noclip — nao testado em todos os jogos
-- Speed — nao testado em todos os jogos
+- FLY — nao testado completamente, pode falhar
+- Noclip — nao testado, pode nao funcionar
+- Speed — nao testado, pode nao funcionar
 - Anti-stun — pode falhar em jogos com stun customizado
+- Bypasses em geral — nao foram validados em todos os cenarios
 
 ---
 
