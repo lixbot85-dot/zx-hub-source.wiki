@@ -8,11 +8,11 @@ Antes de tudo, voce precisa de um **executor de scripts** compativel.
 - **Delta** — gratuito, estavel
 - **Synapse Z** — pago, robusto
 - **Fluxus** — gratuito
-- **KRNL** — descontinuado, mas ainda funciona em alguns casos
+- **KRNL** — descontinuado, mas era usado pelo criador para testar no mobile
 
 ### Executores Limitados (sem decompiler)
 - Xeno
-- Solara
+- Solara (Usado pelo criador para testar no computador)
 
 ### Executores Bloqueados
 - Trigon
