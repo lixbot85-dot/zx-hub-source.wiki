@@ -14,7 +14,13 @@ O **ZX Hub** e uma colecao de scripts para Roblox, criada para funcionar em **fa
 
 ## O que e o CopyHub V5?
 
-O **CopyHub** era um script que veio antes do **ZX HUB**, ele foi patchado pelo Link RedzLib sumir, assim apareceu o **ZX HUB**, agora a V5 tem novas coisas do antigo **CopyHub V3**.
+O CopyHub é um projeto que veio antes do ZX Hub.
+
+A versão antiga, CopyHub V3, ficou conhecida por ser um hub sem key, mas acabou sendo patchada quando a dependência do RedzLib deixou de funcionar. O projeto permaneceu nesse estado por um período.
+
+Posteriormente, o ZX Hub surgiu como um novo projeto.
+
+Agora, o CopyHub V5 representa o retorno do projeto, trazendo novas funcionalidades e também elementos inspirados no antigo CopyHub V3.
 
 ## Navegacao rapida
 
