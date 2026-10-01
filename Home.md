@@ -16,12 +16,12 @@ O **ZX Hub** e uma colecao de scripts para Roblox, criada para funcionar em **fa
 
 | Pagina | Descricao |
 |---|---|
-| [Getting Started](../../wiki/Getting-Started) | Como instalar e usar |
-| [Scripts](../../wiki/Scripts) | Detalhes de cada versao |
-| [Desbloqueadores](../../wiki/Unlockers) | Killers, skins e emotes |
-| [Music Player](../../wiki/Music-Player) | Como usar o player |
-| [FAQ](../../wiki/FAQ) | Perguntas frequentes |
-| [Troubleshooting](../../wiki/Troubleshooting) | Solucao de problemas |
+| [Getting Started](Getting‐Started) | Como instalar e usar |
+| [Scripts](Scripts) | Detalhes de cada versao |
+| [Desbloqueadores](Unlockers) | Killers, skins e emotes |
+| [Music Player](Music-Player) | Como usar o player |
+| [FAQ](FAQ) | Perguntas frequentes |
+| [Troubleshooting](Troubleshooting) | Solucao de problemas |
 
 ---
 
