@@ -11,7 +11,7 @@ O repositorio contem 3 scripts diferentes.
 
 | Script | Versao | Status | Desenvolvimento |
 |---|---|---|---|
-| ZXhub Legacy | 1.0.9 (Build 444) | Final | Apenas correcoes |
+| ZXhub Legacy | 1.0.9 (Build 444) | Final | Descontinuado |
 | ZXhub Rework | 0.0.4 (BETA) | Arquivado | Parado |
 | Obfuscated Brookhaven | N/A | Variante | N/A |
 
@@ -23,7 +23,7 @@ Arquivo: ZXhubV6.luau
 
 Status: Final / Legacy
 
-Versao estavel e completa do ZX Hub. Recebe apenas correcoes de bugs, sem novas funcionalidades.
+Versao estavel e completa do ZX Hub. Não recebe correcoes de bugs ou novas funcionalidades.
 
 ### Funcionalidades
 
