@@ -27,8 +27,7 @@ O **ZX Hub** e uma colecao de scripts para Roblox, criada para funcionar em **fa
 
 ## Aviso
 
-Este projeto e **apenas para fins educacionais**.
-O uso pode violar os Termos de Servico do Roblox e resultar em **banimento permanente**.
+O uso pode violar os Termos de Servico do Roblox e resultar em **banimento permanente**, recomendado usar VPN quando usar.
 
 > **NUNCA** execute no jogo original do Forsaken.
 
