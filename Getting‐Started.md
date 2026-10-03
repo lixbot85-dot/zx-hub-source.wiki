@@ -25,8 +25,9 @@ Antes de tudo, voce precisa de um **executor de scripts** compativel.
 
 | Versao | Arquivo | Quando usar |
 |---|---|---|
-| Rework | `ReworkZxhub.luau` | Se quer as funcionalidades mais recentes (BETA) |
+| Rework | `ReworkZxhub.luau` | Se quer as funcionalidades mais recentes (BETA mas atualmente o desenvolvimento pausado) |
 | Legacy | `ZXhubV6.luau` | Se prefere a versao estavel final |
+| Original | `CopyhubV5.luau` | Se prefere a versao original e funcional |
 
 ### 2. Copie o script
 
