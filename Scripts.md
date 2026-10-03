@@ -13,6 +13,7 @@ O repositorio contem 3 scripts diferentes.
 |---|---|---|---|
 | ZXhub Legacy | 1.0.9 (Build 444) | Final | Descontinuado |
 | ZXhub Rework | 0.0.4 (BETA) | Arquivado | Parado |
+| Copyhub V5 | 0.0.1 | Em Dev | Em desenvolvimento |
 | Obfuscated Brookhaven | N/A | Variante | N/A |
 
 ---
@@ -83,6 +84,15 @@ Versao experimental do ZX Hub, focada em bypass de anti-cheat. O desenvolvimento
 
 - [Pagina completa do ZXhub Rework](ZXhub-Rework)
 - [Ver codigo-fonte](../../blob/main/ReworkZxhub.luau)
+
+## CopyHub V5 — 0.0.1
+
+Arquivo: ReworkZxhub.luau
+
+Status: Em desenvolvimento (Em breve disponível)
+
+Versao original refeita da V3.
+
 
 ---
 
